@@ -1,0 +1,5 @@
+/app/core/config.php
+/public/uploads/
+.DS_Store
+Thumbs.db
+.vscode/

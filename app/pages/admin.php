@@ -1,0 +1,2 @@
+<?php
+redirect("admin/dashboard");
